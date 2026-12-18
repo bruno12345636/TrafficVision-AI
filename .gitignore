@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/
+*.zip
+*.mp4
+*.avi
+*.pt
+
+!models/trafficnet_v2.pt
